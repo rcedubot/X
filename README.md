@@ -79,7 +79,7 @@ A lightweight and modern WhatsApp Web library built on WebSockets for Node.js.
 | Field | Value |
 |---------|---------|
 | Name | baileys_zero |
-| Version | 1.2.0 |
+| Version | 1.2.1 |
 | License | MIT |
 | Module Type | ESM |
 | Node.js | >= 20.0.0 |
