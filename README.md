@@ -79,7 +79,7 @@ A lightweight and modern WhatsApp Web library built on WebSockets for Node.js.
 | Field | Value |
 |---------|---------|
 | Name | baileys_zero |
-| Version | 1.2.1 |
+| Version | 1.2.2 |
 | License | MIT |
 | Module Type | ESM |
 | Node.js | >= 20.0.0 |
@@ -267,7 +267,6 @@ sock.ev.on('creds.update', saveCreds)
 
 | Author | Community |
 | :--- | :--- |
-| **Rashmika** | [𝙓𝙋𝙍𝙊𝙑𝙚𝙧𝙨𝙚 𝙊𝙁𝘾](https://whatsapp.com/channel/0029VbBbldUJ93wbCIopwf2m) |
 | **Rocky** | [𝛯𝛭𝐼𝚴𝛯𝚴𝐶𝛯 亇𝛯𝐶𝐻](https://whatsapp.com/channel/0029Vb6X1kv0Qeabrr1Dlp03) |
 
 ## License

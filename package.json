@@ -8,7 +8,7 @@
     "automation"
   ],
   "license": "MIT",
-  "author": "Rashmika & Rocky",
+  "author": "DR Rocky",
   "main": "lib/index.js",
   "types": "lib/index.d.ts",
   "files": [
